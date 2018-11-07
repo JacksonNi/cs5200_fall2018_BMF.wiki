@@ -1,7 +1,7 @@
 # Project Description
-## 1. Problem Statement:<br>
-For a soccer tournament, there is no good management system to help the relevant people (tournament faculty,coach, player, etc.)  to know the necessary information easily and work better.<br>
-## 2. Proposed Solution:<br>
+## 1. Problem statement:<br>
+For a soccer tournament, there is no good management system to help the relevant people (tournament faculty, coach, player, etc.)  to know the necessary information easily and work better.<br>
+## 2. Proposed solution:<br>
 Create a soccer team management system to help operate the soccer tournament well. For instance, coach can read the information about players and matches by this system. Player can know the information about matches by this system. Fans can know the news about the match by this system.<br>
 
 ## 3. Potential domain objects:<br> 
@@ -11,11 +11,11 @@ Each club has its own club jersey(object)<br>
 Each club joins a tournament(object)<br> 
 (2) Tournament<br> 
 **Relations with other domain objects**: <br> 
-Each club(object) joins a tournament<br> 
-Tournament has a season(object)<br> 
+Many clubs(object) join a tournament<br> 
+One tournament has many seasons(object)<br> 
 (3) Season<br> 
 **Relations with other domain objects**: <br> 
-Tournament has a season(object)<br> 
+One tournament has many seasons(object)<br> 
 Season has a season goal(object)<br> 
 Season has a season results(object)<br> 
 (4) Match<br> 
@@ -78,4 +78,5 @@ Fan user will pay attention to the information about object: tournament, match<b
 Fan user can follow club<br> 
 
 ## 5.API used in the project:
+We will get our data from a API provided by https://developer.sportradar.com/docs/read/football_soccer/Soccer_v3#soccer-v3-api-map, which contain all the data for leagues, conferences, teams, games, and players. Since we are going to build a soccer team management system, this API is a perfect fit that we could get almost every piece of data we want for our own database.  We will using HTTP request to acquire those data, then apply data processing to fit our own database schema. Here, we separate those data for two part, one is basic data such as team info, player info etc., the other is dynamic data such as match info, which would be updated almost every day. For static data, we will store them into our own database locally and manually during the development of our database, since we might have to do some change to those data. For dynamic data, we will acquire them remotely from our back-end to keep track of the update.  
 
