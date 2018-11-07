@@ -15,12 +15,13 @@ Many clubs(object) join a tournament<br>
 One tournament has many seasons(object)<br> 
 (3) Season<br> 
 **Relations with other domain objects**: <br> 
-One tournament has many seasons(object)<br> 
+One tournament(object) has many seasons<br> 
 Season has a season goal(object)<br> 
-Season has a season results(object)<br> 
+Season has a season results(object)<br>
+Season has many matches(object)<br> 
 (4) Match<br> 
 **Relations with other domain objects**: <br> 
-Match contains a season(object)<br> 
+Season(object) has many matches<br>  
 Match has competitor(object) and news(object)<br> 
 (5) Competitor<br> 
 **Relations with other domain objects**: <br> 
