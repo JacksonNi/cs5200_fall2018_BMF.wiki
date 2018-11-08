@@ -1,6 +1,6 @@
 ![image](https://github.com/Mengqi29/cs5200_fall2018_li/blob/master/project3_UML.png)
 
-This diagram shows the design of our system. 
+This diagram shows the visualization design of our system. 
 
 We have four roles(coach, player, fan, faculty), one admin and one anonymous user. Admin has highest authorization in the whole system and coach could determine the player. Fans could search and watch news for free, but they have to pay for looking for some specific info. Also, they can follow some clubs and players which they like. Players could fill in their own info and there is a special class (Role) for them to match the different club they play for with different period. And the main duty of Faculty is to manage tournament and integrate seasons info. When an anonymous user visit our system, they have to agree our terms first and to browse free info, but they can't follow clubs and players.
 
