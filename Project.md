@@ -1,6 +1,6 @@
 # Project Description
 ## 1. Problem statement:<br>
-For a soccer tournament, there is no good management system to help the relevant people (tournament faculty, coach, player, etc.)  to know the necessary information easily and work better.<br>
+For a soccer tournament, there is no good management system to help the relevant people (tournament faculty, coach, player, etc.)  to know the necessary information easily. And this system will help them work better.<br>
 ## 2. Proposed solution:<br>
 Create a soccer team management system to help operate the soccer tournament well. For instance, coach can read the information about players and matches by this system. Player can know the information about matches by this system. Fans can know the news about the match by this system.<br>
 
