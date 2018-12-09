@@ -31,7 +31,7 @@ Competitor has lineups(object)<br>
 ## 4. Potential human users:<br> 
 (1) Faculty, the tournament faculty<br> 
 **Goals that manager can accomplish by using this Management System**:<br> 
-Create/Read/Update/Delete the information about tournament, match<br>  
+Create/Read/Update/Delete the information about tournament, match
 **Relations with other users**:<br> 
 Faculty can read and update the information of coach<br> 
 Faculty can read and update the information of player<br> 
