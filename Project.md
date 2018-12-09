@@ -31,7 +31,7 @@ Competitor has lineups(object)<br>
 ## 4. Potential human users:<br> 
 (1) Faculty, the tournament faculty<br> 
 **Goals that manager can accomplish by using this Management System**:<br> 
-Create/Read/Update/Delete the information about tournament, match
+Create/Read/Update/Delete the information about tournament, match<br>
 **Relations with other users**:<br> 
 Faculty can read and update the information of coach<br> 
 Faculty can read and update the information of player<br> 
@@ -80,4 +80,3 @@ Fan user can follow club(object)<br>
 
 ## 5.API used in the project:
 We will get our data from a API provided by https://developer.sportradar.com/docs/read/football_soccer/Soccer_v3#soccer-v3-api-map, which contains all the data for leagues, conferences, teams, games, and players. Since we are going to build a soccer team management system, this API is a perfect fit that we could get almost every piece of data we want for our own database. We will use HTTP request to acquire those data, then apply data processed to fit our own database schema. Here, we separate those data for two parts, one is the basic data such as team info, player info etc., the other is the dynamic data such as match info, which would be updated almost every day. For static data, we will store them into our own database locally and manually during the development of our database, since we might have to do some change to those data. For dynamic data, we will acquire them remotely from our back-end to keep track of the update.  
-
