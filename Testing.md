@@ -19,7 +19,7 @@ Add seasons to a tournament<br>
 Add matches to a season<br>
 Add club season goals to a season<br>
 Add club season results to a season<br>
-Add competitors to a match
+Add lineups to a match
 ### 8. An admin creates a user 
 ### 9. An admin lists all users
 ### 10. An admin edits/updates a particular user 
