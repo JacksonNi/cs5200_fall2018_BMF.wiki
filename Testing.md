@@ -6,7 +6,6 @@ Search Tournament by tournamentName<br>
 Search Season by seasonName
 ### 3. A user views details of a particular domain object listed in the search results 
 Clicking on a particular Season displays more details of the season such as scheduled, played etc.<br>
-Clicking on a particular Tournament displays more details of the tournament such as categoryName and countryCode.<br>
 Clicking on a particular Club displays more details of the club such as country, venue and cityName.
 ### 4. A user views all domain objects related to the user 
 Fans could see all their followed clubs in their profile page<br>
