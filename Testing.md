@@ -1,6 +1,5 @@
 ### 1. A user related to another user
 Fan could follow their favorite players<br>
-Fan could follow their favorite coaches
 ### 2. A user searches for a list of domain objects that match a criteria
 Search Club by clubName<br>
 Search Tournament by tournamentName<br>
