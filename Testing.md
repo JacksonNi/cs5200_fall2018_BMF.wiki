@@ -7,7 +7,7 @@
 <br>
 <p align="center">Figure1</p>
 
-**(2)Enter the management system as admin ** <br>
+**(2)Enter the management system as admin** <br>
 **_[Satisfied Testing Requirement (8,9,10,11)]_** <br>
 ① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
 Username: Admin, Password: iamadmin<br>
