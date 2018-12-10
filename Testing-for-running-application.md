@@ -4,8 +4,7 @@
 ### 2. To test the application, please follow the steps carefully, all the inputs here do not have any quotation marks:
 <br>
 (1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:
-![image](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
-Figure1
+![figure1](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
 <br>
 (2)Enter the management system as anonymous<br>
 Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.<br>
