@@ -2,7 +2,6 @@
 ### 1. First, download the front-end project file. To run the react project, follow the README.md in the folder react-client
 
 ### 2. To test the application, please follow the steps carefully, all the inputs here do not have any quotation marks:
-<br>
 (1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:
 ![figure1](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
 <br>
