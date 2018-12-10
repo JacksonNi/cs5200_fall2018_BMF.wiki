@@ -1,0 +1,57 @@
+Instruction to test the project application
+1. First, download the front-end project file. To run the react project, follow the README.md in the folder react-client 
+2. To test the application, please follow the steps carefully, all the inputs here do not have any quotation marks:
+(1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:
+
+Figure1
+(2)	Enter the management system as anonymous
+Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.
+Then, back to the login/register page after clicking the button ‘Log out’
+(3)	Then, enter the management system as admin
+① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:
+Username: Admin, Password: iamadmin
+(These data have been saved in mysql before)
+Now, you will be directly to page of admin, where the profile of admin and some functions are shown,
+② In the new page, press the button ‘List All Users’, all the users will show on the bottom in the form of list. Then, press ‘Log out’ to go back to login/register page
+③ Repeat the step①, enter the admin page again. As shown in figure2, by inputting the information and pressing the button ‘Create’, create a new role(player) with information:
+Name: rose, UserName: rose, Password: iamrose, Type: player
+
+
+Figure2
+Back to the mysql that we use, we can find a role with same information in the table User. 
+④ On the other hand, back to the page of Admin, search role with name ‘rose’ by pressing the button ‘Search’, the one left to the button ‘List All Users’, the information will show below. 
+⑤ At the same time, there are two buttons ‘update’ and ‘delete’ left to the information. By pressing the button ‘delete’, the role will be removed from the back-end database, which can be also checked in the mysql.
+⑥ Click the button ‘Log out’, you will go back to the login/register page
+(4) Next, enter the soccer management system as a fan.
+① Register a fan role by choosing the role in the rolling bar as ‘fan’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
+Username: bob, Password: iambob
+② After entering the new page, we also the profile information of that fan and some functions, such as following a club and a player as a fan.
+③ By inputting the club name in the text box and pressing the right button ‘follow’, a fan will follow that club. Press the button ’List All Clubs’, the corresponding clubs’ names will show under the text ‘Club Name’. By inputting the player name in the text box and pressing the right button ‘follow’, a fan will follow that player. Press the button ’List All Players’, the corresponding players’ names will show under the text ‘Player Name’.
+In fact, what we do in this part during the testing process is:
+Input the club name ‘AS Monaco’, press ‘Follow’ and ‘List All Clubs’, then ‘AS Monaco’ will show under ‘Club Name’. Then, Input the club name ‘FC Barcelona’, press ‘follow’ and ‘List All Clubs’, then ‘FC Barcelona’ will show under ‘AS Monaco’.
+Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Clubs’, then ‘jemerson’ will show under ‘pele’.
+④. Press ‘Log out’ to exit and go back to login/register page.
+(5)	Next, enter the soccer management system as a coach
+① Register a coach role by choosing the role in the rolling bar as ‘coach’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
+Username: Mike, Password: iammike
+② After entering the new page, we also the profile information of that coach. By inputting the tournament name in text box and press the button ‘Search’, the corresponding tournament information will show in the new page. In fact, what we do here is to input ‘Premier League’ as tournament and press ’Search’. The new page with title ‘tournament’ will show the information about ‘Premier League’ and has a function to search season. 
+③ In the ‘tournament’ page, by inputting the season name in text box and press the button ‘Search’ , the relevant season information will show in the new page. In fact, what we do here is input ‘Premier League 18/19’ as season and press ’Search’. The new page with title ‘season’ will show the information about the season ‘Premier League 18/19’ and has a function to search matches
+④ In the new ‘season’ page, there is a button ‘Search Matches’. Press this button, we can get all the match information list about that season in another new page with title ‘match’.
+⑤ In the ‘match’ page, there are two buttons: Home info and Away, at the right of each line. Press one of them, we can get different information. In fact, what we do here is to press ‘Home Info’ at the first line. Then, we will be directed to a new page with title ‘home’
+⑥ In the ‘home’ page, a line will show relevant information and a button ’Get Lineups’ is on the bottom of the information. Press the ‘Get Lineups’, then, many lines of lineups will show at the bottom of Get Lineups.
+⑦ At the end of lineup information, there is a blank line and a button ‘Create’. Fill in the information of lineup and press ‘Create’, a new lineup will be created in the database. In fact, what we do is input the information of lineup:
+Position: Right back, Player ID: sr:plaer:12345
+Press ‘Create’, a new lineup is created.
+(6) Next, enter the soccer management system as a player.
+① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:
+Username: pele, Password: iampele
+(These data have been saved in mysql before)
+Then, we will be directly to a new page with title ‘player’
+② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.
+(7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end
+
+
+
+
+
+
