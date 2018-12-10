@@ -5,9 +5,11 @@
 (1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:
 ![figure1](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
 <br>
+<p align="center">Figure1</p>
 (2)Enter the management system as anonymous<br>
 Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.<br>
 Then, back to the login/register page after clicking the button ‘Log out’<br>
+
 (3)Then, enter the management system as admin<br>
 ① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
 Username: Admin, Password: iamadmin<br>
@@ -17,11 +19,12 @@ Now, you will be directly to page of admin, where the profile of admin and some 
 ③ Repeat the step①, enter the admin page again. As shown in figure2, by inputting the information and pressing the button ‘Create’, create a new role(player) with information:<br>
 Name: rose, UserName: rose, Password: iamrose, Type: player<br>
 ![imagine](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig2_adminCreate.png)
-Figure2<br>
+<p align="center">Figur12</p>
 Back to the mysql that we use, we can find a role with same information in the table User. <br>
 ④ On the other hand, back to the page of Admin, search role with name ‘rose’ by pressing the button ‘Search’, the one left to the button ‘List All Users’, the information will show below. <br>
 ⑤ At the same time, there are two buttons ‘update’ and ‘delete’ left to the information. By pressing the button ‘delete’, the role will be removed from the back-end database, which can be also checked in the mysql.<br>
 ⑥ Click the button ‘Log out’, you will go back to the login/register page<br>
+
 (4) Next, enter the soccer management system as a fan.<br>
 ① Register a fan role by choosing the role in the rolling bar as ‘fan’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:<br>
 Username: bob, Password: iambob<br>
@@ -33,6 +36,7 @@ Input the club name ‘AS Monaco’, press ‘Follow’ and ‘List All Clubs’
 Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Clubs’, then ‘jemerson’ will show under ‘pele’.<br>
 ![fig4](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig4_FollowedList.png)
 ④. Press ‘Log out’ to exit and go back to login/register page.<br>
+
 (5)Next, enter the soccer management system as a coach<br>
 ① Register a coach role by choosing the role in the rolling bar as ‘coach’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
 Username: Mike, Password: iammike<br>
@@ -41,13 +45,13 @@ Username: Mike, Password: iammike<br>
 ④ In the new ‘season’ page, there is a button ‘Search Matches’. Press this button, we can get all the match information list about that season in another new page with title ‘match’.<br>
 ⑤ In the ‘match’ page, there are two buttons: Home info and Away, at the right of each line. Press one of them, we can get different information. In fact, what we do here is to press ‘Home Info’ at the first line. Then, we will be directed to a new page with title ‘home’.<br>
 ⑥ In the ‘home’ page, a line will show relevant information and a button ’Get Lineups’ is on the bottom of the information. Press the ‘Get Lineups’, then, many lines of lineups will show at the bottom of Get Lineups.
-⑦ At the end of lineup information, there is a blank line and a button ‘Create’. Fill in the information of lineup and press ‘Create’, a new lineup will be created in the database. In fact, what we do is input the information of lineup:<br>
+⑦ At the end of lineup information, there is a blank line and a button ‘Create’. Fill in the information of lineup and press ‘Create’, a new lineup will be created in the database. In fact, what we do is input the information of lineup:
 Position: Right back, Player ID: sr:plaer:12345<br>
 Press ‘Create’, a new lineup is created.<br>
+
 (6) Next, enter the soccer management system as a player.<br>
-① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
-Username: pele, Password: iampele<br>
-(These data have been saved in mysql before)<br>
+① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:Username(These data have been saved in mysql before): pele, Password: iampele<br>
 Then, we will be directly to a new page with title ‘player’<br>
 ② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.<br>
-(7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end.
+
+(7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end.<br>
