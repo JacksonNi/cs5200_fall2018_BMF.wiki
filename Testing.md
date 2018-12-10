@@ -7,8 +7,7 @@
 <br>
 <p align="center">Figure1</p>
 
-(2)Then, enter the management system as admin <br>
-**{Satisfied Testing Requirement (8,9,10,11)}** <br>
+(2)Enter the management system as admin **{Satisfied Testing Requirement (8,9,10,11)}** <br>
 ① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
 Username: Admin, Password: iamadmin<br>
 (These data have been saved in mysql before)<br>
