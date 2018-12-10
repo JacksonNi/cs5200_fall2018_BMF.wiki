@@ -8,7 +8,7 @@
 <p align="center">Figure1</p>
 
 **(2)Enter the management system as admin ** <br>
-_**{Satisfied Testing Requirement (8,9,10,11)}** _<br>
+**_[Satisfied Testing Requirement (8,9,10,11)]_** <br>
 ① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
 Username: Admin, Password: iamadmin<br>
 (These data have been saved in mysql before)<br>
@@ -28,7 +28,7 @@ Click the button below ‘announcement’, you will be directly to a new page, w
 Then, back to the login/register page after clicking the button ‘Log out’<br>
 
 **(4) Next, enter the soccer management system as a player.** <br>
-_**Satisfied testing requirement for user could have different authorizations**_ <br>
+_**[Satisfied testing requirement for user could have different authorizations**]_ <br>
 ① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:Username(These data have been saved in mysql before): pele, Password: iampele<br>
 Then, we will be directly to a new page with title ‘player’<br>
 ② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.<br>
@@ -52,7 +52,7 @@ Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, t
 ④. Press ‘Log out’ to exit and go back to login/register page.<br>
 
 (6)Next, enter the soccer management system as a coach<br>
-**Satisfied Testing Requirement (2,3,6,7)** <br>
+**_[Satisfied Testing Requirement (2,3,6,7)]_** <br>
 ① Register a coach role by choosing the role in the rolling bar as ‘coach’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
 Username: Mike, Password: iammike <br>
 ![fig5](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig5_createCoach.png)
