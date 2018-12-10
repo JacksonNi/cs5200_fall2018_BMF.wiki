@@ -20,7 +20,7 @@ Name: rose, UserName: rose, Password: iamrose, Type: player<br>
 Back to the mysql that we use, we can find a role with same information in the table User. <br>
 ④ On the other hand, back to the page of Admin, search role with name ‘rose’ by pressing the button ‘Search’, the one left to the button ‘List All Users’, the information will show below. <br>
 ⑤ At the same time, there are two buttons ‘update’ and ‘delete’ left to the information. By pressing the button ‘delete’, the role will be removed from the back-end database, which can be also checked in the mysql.<br>
-⑥ Click the button ‘Log out’, you will go back to the login/register page<br>
+⑥ Click the button ‘Log out’, you will go back to the login/register page. <br>
 
 (3)Enter the management system as anonymous<br>
 Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.<br>
@@ -30,6 +30,7 @@ Then, back to the login/register page after clicking the button ‘Log out’<br
 ① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:Username(These data have been saved in mysql before): pele, Password: iampele<br>
 Then, we will be directly to a new page with title ‘player’<br>
 ② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.<br>
+![fig12](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig13_playerUpdate.png)
 
 (5) Next, enter the soccer management system as a fan.<br>
 ① Register a fan role by choosing the role in the rolling bar as ‘fan’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:<br>
