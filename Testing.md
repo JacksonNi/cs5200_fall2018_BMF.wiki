@@ -15,11 +15,11 @@ Fans sees all their favorite soccer players in their profile page
 Faculty creates several Tournament with different seasons<br>
 Coach creates lineups for different matches
 ### 7. A domain object related to another domain object
+Add lineups to a match<br>
 Add seasons to a tournament<br>
 Add matches to a season<br>
 Add club season goals to a season<br>
-Add club season results to a season<br>
-Add lineups to a match
+Add club season results to a season
 ### 8. An admin creates a user 
 ### 9. An admin lists all users
 ### 10. An admin edits/updates a particular user 
