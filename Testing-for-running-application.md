@@ -65,6 +65,7 @@ Username: Mike, Password: iammike <br>
 ④ In the new ‘season’ page, there is a button ‘Search Matches’. Press this button, we can get all the match information list about that season in another new page with title ‘match'. <br>
 ![fig8](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig9_season.png)
 <p align="center">Figure9</p>
+
 ⑤ In the ‘match’ page, there are two buttons: Home info and Away, at the right of each line. Press one of them, we can get different information. In fact, what we do here is to press ‘Home Info’ at the first line. Then, we will be directed to a new page with title ‘home’. <br>
 ![fig9](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig10_searchMatches.png)
 <p align="center">Figure10</p>
