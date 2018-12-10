@@ -86,7 +86,7 @@ Press ‘Create’, a new lineup is created. <br>
 
 (7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end.<br>
 
-## Testing Validations
+## Testing Requirements
 ### 1. A user related to another user
 Fan could follow their favorite players <br>
 ### 2. A user searches for a list of domain objects that match a criteria
