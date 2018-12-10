@@ -29,7 +29,9 @@ Username: bob, Password: iambob<br>
 ③ By inputting the club name in the text box and pressing the right button ‘follow’, a fan will follow that club. Press the button ’List All Clubs’, the corresponding clubs’ names will show under the text ‘Club Name’. By inputting the player name in the text box and pressing the right button ‘follow’, a fan will follow that player. Press the button ’List All Players’, the corresponding players’ names will show under the text ‘Player Name’.
 In fact, what we do in this part during the testing process is:<br>
 Input the club name ‘AS Monaco’, press ‘Follow’ and ‘List All Clubs’, then ‘AS Monaco’ will show under ‘Club Name’. Then, Input the club name ‘FC Barcelona’, press ‘follow’ and ‘List All Clubs’, then ‘FC Barcelona’ will show under ‘AS Monaco’.<br>
+![fig3](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig3_fanFollowed.png)
 Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Clubs’, then ‘jemerson’ will show under ‘pele’.<br>
+![fig4](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig4_fanFollowedList.png)
 ④. Press ‘Log out’ to exit and go back to login/register page.<br>
 (5)Next, enter the soccer management system as a coach<br>
 ① Register a coach role by choosing the role in the rolling bar as ‘coach’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
