@@ -5,11 +5,12 @@
 <br>
 (1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:
 ![image](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
-Figure1<br>
-(2)	Enter the management system as anonymous<br>
+Figure1
+<br>
+(2)Enter the management system as anonymous<br>
 Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.<br>
 Then, back to the login/register page after clicking the button ‘Log out’<br>
-(3)	Then, enter the management system as admin<br>
+(3)Then, enter the management system as admin<br>
 ① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
 Username: Admin, Password: iamadmin<br>
 (These data have been saved in mysql before)<br>
