@@ -42,34 +42,38 @@ In fact, what we do in this part during the testing process is:<br>
 Input the club name ‘AS Monaco’, press ‘Follow’ and ‘List All Clubs’, then ‘AS Monaco’ will show under ‘Club Name’. Then, Input the club name ‘FC Barcelona’, press ‘follow’ and ‘List All Clubs’, then ‘FC Barcelona’ will show under ‘AS Monaco’.<br>
 ![fig3](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig3_fanFollowed.png)
 <p align="center">Figure4</p>
-Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Clubs’, then ‘jemerson’ will show under ‘pele’.<br>
+Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Clubs’, then ‘jemerson’ will show under ‘pele’. <br>
+
 ![fig4](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig4_FollowedList.png)
 <p align="center">Figure5</p>
 ④. Press ‘Log out’ to exit and go back to login/register page.<br>
 
 (6)Next, enter the soccer management system as a coach<br>
 ① Register a coach role by choosing the role in the rolling bar as ‘coach’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
-Username: Mike, Password: iammike<br>
+Username: Mike, Password: iammike <br>
 ![fig5](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig5_createCoach.png)
 <p align="center">Figure6</p>
 ② After entering the new page, we also the profile information of that coach. By inputting the tournament name in text box and press the button ‘Search’, the corresponding tournament information will show in the new page. In fact, what we do here is to input ‘Premier League’ as tournament and press ’Search’. The new page with title ‘tournament’ will show the information about ‘Premier League’ and has a function to search season. <br>
+
 ![fig6](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig6_searchTournament.png)
 <p align="center">Figure7</p>
-③ In the ‘tournament’ page, by inputting the season name in text box and press the button ‘Search’ , the relevant season information will show in the new page. In fact, what we do here is input ‘Premier League 18/19’ as season and press ’Search’. The new page with title ‘season’ will show the information about the season ‘Premier League 18/19’ and has a function to search matches.<br>
+
+③ In the ‘tournament’ page, by inputting the season name in text box and press the button ‘Search’ , the relevant season information will show in the new page. In fact, what we do here is input ‘Premier League 18/19’ as season and press ’Search’. The new page with title ‘season’ will show the information about the season ‘Premier League 18/19’ and has a function to search matches. <br>
+
 ![fig7](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig7_tournament.png)
 <p align="center">Figure8</p>
-④ In the new ‘season’ page, there is a button ‘Search Matches’. Press this button, we can get all the match information list about that season in another new page with title ‘match’.<br>
+④ In the new ‘season’ page, there is a button ‘Search Matches’. Press this button, we can get all the match information list about that season in another new page with title ‘match’. <br>
 ![fig8](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig9_season.png)
 <p align="center">Figure9</p>
-⑤ In the ‘match’ page, there are two buttons: Home info and Away, at the right of each line. Press one of them, we can get different information. In fact, what we do here is to press ‘Home Info’ at the first line. Then, we will be directed to a new page with title ‘home’.<br>
+⑤ In the ‘match’ page, there are two buttons: Home info and Away, at the right of each line. Press one of them, we can get different information. In fact, what we do here is to press ‘Home Info’ at the first line. Then, we will be directed to a new page with title ‘home’. <br>
 ![fig9](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig10_searchMatches.png)
 <p align="center">Figure10</p>
-⑥ In the ‘home’ page, a line will show relevant information and a button ’Get Lineups’ is on the bottom of the information. Press the ‘Get Lineups’, then, many lines of lineups will show at the bottom of Get Lineups.
+⑥ In the ‘home’ page, a line will show relevant information and a button ’Get Lineups’ is on the bottom of the information. Press the ‘Get Lineups’, then, many lines of lineups will show at the bottom of Get Lineups. <br>
 ![fig10](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig11_getHomeClubInfo.png)
 <p align="center">Figure11</p>
 ⑦ At the end of lineup information, there is a blank line and a button ‘Create’. Fill in the information of lineup and press ‘Create’, a new lineup will be created in the database. In fact, what we do is input the information of lineup:
-Position: Right back, Player ID: sr:plaer:12345<br>
-Press ‘Create’, a new lineup is created.<br>
+Position: Right back, Player ID: sr:plaer:12345 <br>
+Press ‘Create’, a new lineup is created. <br>
 ![fig11](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig12_addLineups.png)
 <p align="center">Figure12</p>
 (7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end.<br>
