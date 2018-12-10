@@ -1,4 +1,4 @@
-![image](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/project3_UML.png)
+![image](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/final_uml.jpg)
 
 This diagram shows the visualization design of our system. 
 
