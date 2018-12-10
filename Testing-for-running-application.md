@@ -8,21 +8,20 @@ Figure1<br>
 Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.
 Then, back to the login/register page after clicking the button ‘Log out’
 (3)	Then, enter the management system as admin
-① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:
-Username: Admin, Password: iamadmin
-(These data have been saved in mysql before)
-Now, you will be directly to page of admin, where the profile of admin and some functions are shown,
-② In the new page, press the button ‘List All Users’, all the users will show on the bottom in the form of list. Then, press ‘Log out’ to go back to login/register page
-③ Repeat the step①, enter the admin page again. As shown in figure2, by inputting the information and pressing the button ‘Create’, create a new role(player) with information:
-Name: rose, UserName: rose, Password: iamrose, Type: player
-
-
-Figure2
-Back to the mysql that we use, we can find a role with same information in the table User. 
-④ On the other hand, back to the page of Admin, search role with name ‘rose’ by pressing the button ‘Search’, the one left to the button ‘List All Users’, the information will show below. 
-⑤ At the same time, there are two buttons ‘update’ and ‘delete’ left to the information. By pressing the button ‘delete’, the role will be removed from the back-end database, which can be also checked in the mysql.
-⑥ Click the button ‘Log out’, you will go back to the login/register page
-(4) Next, enter the soccer management system as a fan.
+① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
+Username: Admin, Password: iamadmin<br>
+(These data have been saved in mysql before)<br>
+Now, you will be directly to page of admin, where the profile of admin and some functions are shown,<br>
+② In the new page, press the button ‘List All Users’, all the users will show on the bottom in the form of list. Then, press ‘Log out’ to go back to login/register page<br>
+③ Repeat the step①, enter the admin page again. As shown in figure2, by inputting the information and pressing the button ‘Create’, create a new role(player) with information:<br>
+Name: rose, UserName: rose, Password: iamrose, Type: player<br>
+![imagine](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig2_adminCreate.png)
+Figure2<br>
+Back to the mysql that we use, we can find a role with same information in the table User. <br>
+④ On the other hand, back to the page of Admin, search role with name ‘rose’ by pressing the button ‘Search’, the one left to the button ‘List All Users’, the information will show below. <br>
+⑤ At the same time, there are two buttons ‘update’ and ‘delete’ left to the information. By pressing the button ‘delete’, the role will be removed from the back-end database, which can be also checked in the mysql.<br>
+⑥ Click the button ‘Log out’, you will go back to the login/register page<br>
+(4) Next, enter the soccer management system as a fan.<br>
 ① Register a fan role by choosing the role in the rolling bar as ‘fan’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
 Username: bob, Password: iambob
 ② After entering the new page, we also the profile information of that fan and some functions, such as following a club and a player as a fan.
@@ -49,6 +48,5 @@ Username: pele, Password: iampele
 Then, we will be directly to a new page with title ‘player’
 ② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.
 (7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end
-
 
 
