@@ -1,6 +1,8 @@
 ## Instruction to test the project application
 1. First, download the front-end project file. To run the react project, follow the README.md in the folder react-client <br>
+<br>
 2. To test the application, please follow the steps carefully, all the inputs here do not have any quotation marks:<br>
+<br>
 (1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:
 ![image](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
 Figure1<br>
@@ -48,4 +50,3 @@ Username: pele, Password: iampele
 Then, we will be directly to a new page with title ‘player’
 ② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.
 (7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end
-
