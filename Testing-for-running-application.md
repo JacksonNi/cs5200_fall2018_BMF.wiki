@@ -6,11 +6,8 @@
 ![figure1](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig1_login.png)
 <br>
 <p align="center">Figure1</p>
-(2)Enter the management system as anonymous<br>
-Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.<br>
-Then, back to the login/register page after clicking the button ‘Log out’<br>
 
-(3)Then, enter the management system as admin<br>
+(2)Then, enter the management system as admin<br>
 ① Login in the management system as Admin by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:<br>
 Username: Admin, Password: iamadmin<br>
 (These data have been saved in mysql before)<br>
@@ -25,7 +22,16 @@ Back to the mysql that we use, we can find a role with same information in the t
 ⑤ At the same time, there are two buttons ‘update’ and ‘delete’ left to the information. By pressing the button ‘delete’, the role will be removed from the back-end database, which can be also checked in the mysql.<br>
 ⑥ Click the button ‘Log out’, you will go back to the login/register page<br>
 
-(4) Next, enter the soccer management system as a fan.<br>
+(3)Enter the management system as anonymous<br>
+Click the button below ‘announcement’, you will be directly to a new page, where you can see the news as anonymous role since you have not registered in the Management System. The only priviledge for an anonymous role is to read some news about soccer.<br>
+Then, back to the login/register page after clicking the button ‘Log out’<br>
+
+(4) Next, enter the soccer management system as a player.<br>
+① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:Username(These data have been saved in mysql before): pele, Password: iampele<br>
+Then, we will be directly to a new page with title ‘player’<br>
+② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.<br>
+
+(5) Next, enter the soccer management system as a fan.<br>
 ① Register a fan role by choosing the role in the rolling bar as ‘fan’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:<br>
 Username: bob, Password: iambob<br>
 ② After entering the new page, we also the profile information of that fan and some functions, such as following a club and a player as a fan.<br>
@@ -37,7 +43,7 @@ Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, t
 ![fig4](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig4_FollowedList.png)
 ④. Press ‘Log out’ to exit and go back to login/register page.<br>
 
-(5)Next, enter the soccer management system as a coach<br>
+(6)Next, enter the soccer management system as a coach<br>
 ① Register a coach role by choosing the role in the rolling bar as ‘coach’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:
 Username: Mike, Password: iammike<br>
 ![fig5](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig5_createCoach.png)
@@ -55,9 +61,5 @@ Username: Mike, Password: iammike<br>
 Position: Right back, Player ID: sr:plaer:12345<br>
 Press ‘Create’, a new lineup is created.<br>
 ![fig11](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig12_addLineups.png)
-(6) Next, enter the soccer management system as a player.<br>
-① Login in the management system as Player by pressing the button ‘Login’ in the login/register page. Before that, input the information in the text boxes:Username(These data have been saved in mysql before): pele, Password: iampele<br>
-Then, we will be directly to a new page with title ‘player’<br>
-② In the page ’player’, there are many text boxes showing the basic profile of a player, such as Name, User Name, Password, Date of Birth, Gender, Nationality, Height, Weight, Jersey Number, Position. Edit the value of these text boxes and press the button ‘Update’, the profile will be updated in the database. In fact, what we do here is edit the Jersey Number as 28 and press the ‘Update’.<br>
 
 (7) In fact, we also have role faculty in the database, but we do not add many functions about faculty in the front-end since we think all the requirement of projected has be satisfied by the steps above and time is limited for us to do more in the front-end.<br>
