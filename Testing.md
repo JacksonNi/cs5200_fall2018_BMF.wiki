@@ -10,8 +10,7 @@ Clicking on a particular Club displays more details of the club such as country,
 ### 4. A user views all domain objects related to the user 
 Fans could see all their followed clubs in their profile page<br>
 ### 5. A user views all other users related to the user 
-Fans sees all their favorite soccer players in their profile page <br>
-Coaches sees all their team members(players) in their profile page
+Fans sees all their favorite soccer players in their profile page
 ### 6. A user related to a domain object 
 Faculty creates several Tournament with different seasons<br>
 Coach creates lineups for different matches
