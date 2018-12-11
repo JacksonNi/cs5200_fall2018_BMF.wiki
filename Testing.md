@@ -45,7 +45,7 @@ In fact, what we do in this part during the testing process is:<br>
 Input the club name ‘AS Monaco’, press ‘Follow’ and ‘List All Clubs’, then ‘AS Monaco’ will show under ‘Club Name’. Then, Input the club name ‘FC Barcelona’, press ‘follow’ and ‘List All Clubs’, then ‘FC Barcelona’ will show under ‘AS Monaco’.<br>
 ![fig3](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig3_fanFollowed.png)
 <p align="center">Figure4</p>
-Input the player name ‘pele’, press ‘Follow’ and ‘List All Clubs’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Clubs’, then ‘jemerson’ will show under ‘pele’. <br>
+Input the player name ‘pele’, press ‘Follow’ and ‘List All Players’, then ‘pele’ will show under ‘Player Name’. Then, Input the player name ‘jemerson’, press ‘follow’ and ‘List All Players’, then ‘jemerson’ will show under ‘pele’. <br>
 
 ![fig4](https://github.com/JacksonNi/cs5200_fall2018_BMF/blob/master/photo/fig4_FollowedList.png)
 <p align="center">Figure5</p>
