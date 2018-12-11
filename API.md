@@ -6,7 +6,7 @@ https://documenter.getpostman.com/view/6079257/RzfiJUrQ
 
 
 
-## API Provided By www.developer.sportrader.com
+## API Provided By https://developer.sportradar.com/docs/read/football_soccer/Soccer_v3#soccer-v3-api-map
 
 We choose open source API provider Sportrader for our project's source data. we grabbed the API data within the domain of European soccer by using our customized JSON parser class to fit our own design, before deploying to AWS.
 
