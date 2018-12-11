@@ -1,5 +1,5 @@
 ## Instruction to test the project application
-### 1. First, the back-end has been deployed in AWS. For the front-end, download the front-end file(react client). To run the react project, follow the README.md in the folder react-client
+### 1. First, the back-end has been deployed in AWS (cs5200_fall2018_bmf folder here is just for you to check). For the front-end, download the front-end file(react-client folder). To run the react project, follow the README.md in the folder react-client
 
 ### 2. To test the application, please follow the steps carefully, all the inputs here do not have any quotation marks:
 **(1) Open a browser, input ‘localhost:3000’, then you can see a login/register page like the figure 1:**
