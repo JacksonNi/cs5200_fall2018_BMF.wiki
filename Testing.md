@@ -37,7 +37,7 @@ Then, we will be directly to a new page with title ‘player’<br>
 
 **(5) Next, enter the soccer management system as a fan.** <br>
 _**[Satisfied Testing Requirement (1,4,5)]**_ <br>
-① Register a fan role by choosing the role in the rolling bar as ‘fan’ and pressing the button ‘Register’. Before that, input the username and password whatever you want. In fact, what we here input is:<br>
+① Login in the management system as fan by pressing the button ‘Login’. Before that, input the username and password whatever you want. In fact, what we here input is:<br>
 Username: bob, Password: iambob<br>
 ② After entering the new page, we also the profile information of that fan and some functions, such as following a club and a player as a fan.<br>
 ③ By inputting the club name in the text box and pressing the right button ‘follow’, a fan will follow that club. Press the button ’List All Clubs’, the corresponding clubs’ names will show under the text ‘Club Name’. By inputting the player name in the text box and pressing the right button ‘follow’, a fan will follow that player. Press the button ’List All Players’, the corresponding players’ names will show under the text ‘Player Name’.
